@@ -20,6 +20,7 @@ AI エージェントが、作業に合う Claude のモデル（haiku・sonnet�
 
 - [Claude Code のモデル設定](https://code.claude.com/docs/en/model-config)
 - [Claude Code のモデルと effort の選び方（公式ブログ）](https://claude.com/blog/claude-model-and-effort-level-in-claude-code)
+- [Opus の使いこなし方とモデルの使い分け（公式ブログ、2026-12-21）](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 
 ## ライセンス
 
